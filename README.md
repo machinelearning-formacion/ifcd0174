@@ -10,7 +10,7 @@ especialidad formativa IFCD0174. Cada código QR del libro lleva a uno de estos 
 | **Compruébalo** | Test de autoevaluación con explicación de cada respuesta |
 | **Actualizado** | Página que se mantiene al día (normativa, versiones, cambios) |
 
-Web publicada: <https://especialidades-formativas.github.io/ifcd0174/>
+Web publicada: <https://machinelearning-formacion.github.io/ifcd0174/>
 
 Este repositorio no es un sitio oficial del SEPE ni de FUNDAE. «Especialidad formativa» es el
 nombre genérico del catálogo público en el que se basa el programa del libro.
